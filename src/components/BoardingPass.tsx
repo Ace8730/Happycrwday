@@ -264,7 +264,7 @@ export default function BoardingPass() {
             {/* Elegant Letter Content */}
             <div className="max-w-md bg-white-trans-5 border border-white-trans-10 rounded-xl p-4 mb-4">
               <p className="text-xs md:text-sm font-light leading-relaxed text-[#E2E8F0]">
-                "To my beautiful cabin crew girl, Shiksha: I am incredibly proud of how hard you work, representing IndiGo Airlines with such grace and charm at 35,000 feet. Today is your day! Thank you for always making my heart fly higher than any airplane in the sky. I love you!"
+                {"\"To my beautiful cabin crew girl, Shiksha: I am incredibly proud of how hard you work, representing IndiGo Airlines with such grace and charm at 35,000 feet. Today is your day! Thank you for always making my heart fly higher than any airplane in the sky. I love you!\""}
               </p>
             </div>
             
